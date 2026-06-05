@@ -1,0 +1,42 @@
+1. Genel Bakış
+Bu Chrome uzantısı, Hizmet İş Sendikası üyelerinin EDYS (Elektronik Doküman Yönetim Sistemi) üzerindeki rutin işlemlerini otomatikleştirmek amacıyla geliştirilmiştir. Kullanıcı gizliliğine saygı göstermek temel önceliğimizdir.
+
+2. Toplanan Veriler
+Uzantı yalnızca şu verileri işler:
+
+Web sitesi içeriği
+
+EDYS sayfasındaki form alanları ve belge içerikleri, otomatizasyon işlemi sırasında okunur.
+
+Kullanıcı tercihleri
+
+Otomasyon ayarları ve yapılandırmalar yerel cihazınızda saklanır.
+
+Kullanıcı etkinliği
+
+Form doldurma ve tıklama adımları yalnızca otomatizasyonun doğru çalışması için işlenir.
+
+3. Verilerin Kullanım Amacı
+İşlenen tüm veriler yalnızca EDYS sistemindeki otomasyon görevlerini yerine getirmek amacıyla kullanılır. Veriler analitik, reklam veya başka herhangi bir amaçla kullanılmaz.
+
+4. Veri Paylaşımı ve Üçüncü Taraflar
+Kullanıcı verileri hiçbir koşulda üçüncü taraflara satılmaz, kiralanmaz veya aktarılmaz. Uzantı herhangi bir harici sunucuya veri göndermez; tüm veriler yalnızca yerel cihazınızda işlenir.
+
+5. Veri Güvenliği
+Uzantı yalnızca EDYS alan adlarında çalışır. Depolanan veriler Chrome'un yerel depolama mekanizmaları aracılığıyla korunur ve yalnızca bu uzantı tarafından erişilebilir.
+
+6. Kullanıcı Hakları
+Kullanıcılar, uzantıyı tarayıcıdan kaldırarak yerel olarak depolanan tüm verileri silebilir. Uzantı, uzak bir sunucuda kullanıcıya ait herhangi bir veri tutmaz.
+
+7. Çocuklara Yönelik Politika
+Bu uzantı yalnızca sendika üyesi yetişkinlere yönelik profesyonel bir araçtır. 18 yaş altı kullanıcılara yönelik herhangi bir veri toplanmaz.
+
+8. Politika Güncellemeleri
+Bu gizlilik politikası gerektiğinde güncellenebilir. Önemli değişiklikler olması halinde kullanıcılar bildirim aracılığıyla bilgilendirilir. Güncel politikaya her zaman bu sayfadan ulaşılabilir.
+
+9. İletişim
+Bu gizlilik politikasına ilişkin sorularınız için geliştiriciye ulaşabilirsiniz:
+
+Hizmet İş Sendikası EDYS Uzantısı
+
+E-posta: abdussamedketen@gmail.com
